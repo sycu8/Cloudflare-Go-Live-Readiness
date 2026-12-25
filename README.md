@@ -1,6 +1,6 @@
 # CF Ready
 
-[**Open CF Ready**](https://ready.orangecloud.vn/) &nbsp; · &nbsp; [Quick start](#quick-start) · [Safety model](#safety-model) · [CLI commands](#cli-commands)
+**[https://ready.orangecloud.vn](https://ready.orangecloud.vn)** &nbsp; · &nbsp; [Quick start](#quick-start) · [Safety model](#safety-model) · [CLI commands](#cli-commands)
 
 CF Ready checks a project before a Cloudflare deployment. Review migration options, security settings, SEO and smoke tests from the CLI or web app.
 
