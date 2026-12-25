@@ -1,16 +1,21 @@
-# CF Ready — Cloudflare Go-Live Readiness
+# CF Ready
 
-**CF Ready** (`cf-ready`) helps developers move from finished code to production-ready Cloudflare deployment with migration checks, security scanning, AI readiness, SEO readiness, and go-live reporting.
+[**Open CF Ready**](https://ready.orangecloud.vn/) &nbsp; · &nbsp; [Quick start](#quick-start) · [Safety model](#safety-model) · [CLI commands](#cli-commands)
+
+CF Ready checks a project before a Cloudflare deployment. Review migration options, security settings, SEO and smoke tests from the CLI or web app.
+
+Kiểm tra dự án trước khi triển khai lên Cloudflare. Xem những gì cần sửa trong mã nguồn và cấu hình trước khi chuyển lưu lượng.
+
+> **Try it** · Start with a read-only scan. Use the report to separate changes needed before launch from checks to repeat after deployment.
 
 | | |
 |---|---|
-| **Live site** | [https://ready.orangecloud.vn](https://ready.orangecloud.vn) |
 | **Web Agent** | [ready.orangecloud.vn/app](https://ready.orangecloud.vn/app/) — upload source or import GitHub, run scans in the browser |
 | **CLI** | `cf-ready` |
 | **npm** | [`@orangecloud/cf-ready`](https://www.npmjs.com/package/@orangecloud/cf-ready) |
 | **License** | MIT |
 
-Community open-source tool; not affiliated with Cloudflare, Inc.
+Independent community project, unaffiliated with Cloudflare, Inc.
 
 ---
 
